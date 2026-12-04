@@ -1,0 +1,40 @@
+{
+    "version": "2.2",
+    "description": "Fast, ad-free image viewer with batch processing and simple editing.",
+    "homepage": "https://xelitan.com/app/xelitan-image-viewer",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://xelitan.com/app/xelitan-image-viewer"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://xelitan.com/download/imageview_v22.zip",
+            "hash": "9afd319a9d04673e7f36a77b0e0cc2354e69ebbc120795d414c7e2818a39f253"
+        }
+    },
+    "bin": [
+        [
+            "XelView.exe",
+            "xelview"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "XelView.exe",
+            "Xelitan Image Viewer"
+        ]
+    ],
+    "persist": "config.ini",
+    "checkver": {
+        "url": "https://xelitan.com/app/xelitan-image-viewer",
+        "regex": "Version:\\s*(\\d+)\\.(\\d+)",
+        "replace": "${1}.${2}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://xelitan.com/download/imageview_v$majorVersion$minorVersion.zip"
+            }
+        }
+    }
+}
