@@ -1,0 +1,42 @@
+{
+    "version": "1.5",
+    "description": "Straightforward video player with built-in video, audio and image decoders.",
+    "homepage": "https://xelitan.com/app/xelitan-video-player",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://xelitan.com/app/xelitan-video-player"
+    },
+    "suggest": {
+        "yt-dlp": "yt-dlp"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://xelitan.com/download/vidplayer_v15.zip",
+            "hash": "9c2f158356f2ad767635cac60cc5beeba50b364b78eadf1f7e5984c60f9f5317"
+        }
+    },
+    "bin": [
+        [
+            "XelitanPlayer.exe",
+            "xelplayer"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "XelitanPlayer.exe",
+            "Xelitan Video Player"
+        ]
+    ],
+    "checkver": {
+        "url": "https://xelitan.com/app/xelitan-video-player",
+        "regex": "Version:\\s*(\\d+)\\.(\\d+)",
+        "replace": "${1}.${2}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://xelitan.com/download/vidplayer_v$majorVersion$minorVersion.zip"
+            }
+        }
+    }
+}
