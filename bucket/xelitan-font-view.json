@@ -1,0 +1,31 @@
+{
+    "version": "1.0",
+    "description": "Easy to use font viewer and converter (OTF, TTF, WOFF, WOFF2, SVG).",
+    "homepage": "https://xelitan.com/app/xelitan-font-view",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://xelitan.com/app/xelitan-font-view"
+    },
+    "url": "https://xelitan.com/download/fontview_v10.zip",
+    "hash": "7d0e661c6212edcf399a1e6887949cc3f7765861d44b27b56f865502a87a6712",
+    "bin": [
+        [
+            "fontview.exe",
+            "fontview"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "fontview.exe",
+            "Xelitan Font View"
+        ]
+    ],
+    "checkver": {
+        "url": "https://xelitan.com/app/xelitan-font-view",
+        "regex": "Version:\\s*(\\d+)\\.(\\d+)",
+        "replace": "${1}.${2}"
+    },
+    "autoupdate": {
+        "url": "https://xelitan.com/download/fontview_v$majorVersion$minorVersion.zip"
+    }
+}
